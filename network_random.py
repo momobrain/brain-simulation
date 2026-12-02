@@ -8,9 +8,9 @@ tau, dt = 10.0, 1.0
 p_fire = [0.07, 0.11, 0.09]      # E1, E2, I
 names = ["E1 (excitatory)", "E2 (excitatory)", "I (inhibitory)"]
 
-weight_E1 = 5.0
+weight_E1 = 8.0
 weight_E2 = 6.0
-weight_I = 17.0
+weight_I = 11.0
 weights = [weight_E1, weight_E2, -weight_I]
 
 seed = 1                          # change this number to get a different random run

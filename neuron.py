@@ -6,7 +6,7 @@ v_thresh = -50.0      # firing threshold (mV)
 v_reset = -65.0       # voltage after a spike (mV)
 tau = 10.0            # how quickly voltage leaks back to rest (ms)
 dt = 1.0              # time step (ms)
-input_current = 16.0  # constant input pushing the voltage up
+input_current = 45.0  # constant input pushing the voltage up
 
 v = v_rest
 voltages = []

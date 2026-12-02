@@ -4,7 +4,7 @@ v_rest, v_thresh, v_reset = -65.0, -50.0, -65.0
 tau, dt = 10.0, 1.0
 
 input_to_A = 20.0   # constant input, only neuron A gets this
-weight = 12.0        # how big a push each A-spike gives B (mV)
+weight = 14.0        # how big a push each A-spike gives B (mV)
 
 vA, vB = v_rest, v_rest
 voltages_A, voltages_B = [], []
